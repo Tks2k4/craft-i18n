@@ -952,6 +952,9 @@ msgstr ""
 msgid "Agents use PdfCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on."
 msgstr ""
 
+msgid "AI"
+msgstr ""
+
 msgid "AI Assistant"
 msgstr "AI ასისტენტი"
 
@@ -981,6 +984,9 @@ msgstr ""
 
 msgid "All annotations are tagged"
 msgstr "ყველა ანოტაცია ტეგირებულია"
+
+msgid "All Commands"
+msgstr ""
 
 msgid "All document contents"
 msgstr "დოკუმენტის მთელი შიგთავსი"
@@ -1016,6 +1022,9 @@ msgid "All pages in range"
 msgstr "დიაპაზონის ყველა გვერდი"
 
 msgid "All permissions"
+msgstr ""
+
+msgid "All Tools"
 msgstr ""
 
 msgid "All tools"
@@ -1684,6 +1693,9 @@ msgstr ""
 msgid "CAdES signature envelope"
 msgstr ""
 
+msgid "Calculating…"
+msgstr ""
+
 msgid "Calculation"
 msgstr ""
 
@@ -1691,6 +1703,9 @@ msgid "Calculation order"
 msgstr "გამოთვლის რიგი"
 
 msgid "Calculation order links"
+msgstr ""
+
+msgid "Calendar"
 msgstr ""
 
 msgid "Calibrate from two points"
@@ -1893,6 +1908,9 @@ msgstr "ტექსტთან ერთად ხაზოვანი გრ
 
 msgid "Change Title"
 msgstr "სათაურის შეცვლა"
+
+msgid "Change view"
+msgstr ""
 
 msgid "Change {key}"
 msgstr "{key}-ის შეცვლა"
@@ -2110,6 +2128,9 @@ msgstr ""
 msgid "Choose a visible point on the model."
 msgstr ""
 
+msgid "Choose a workspace"
+msgstr ""
+
 msgid "Choose advanced unit formats first."
 msgstr ""
 
@@ -2305,6 +2326,9 @@ msgstr ""
 msgid "Close panel"
 msgstr "პანელის დახურვა"
 
+msgid "Close panel window"
+msgstr ""
+
 msgid "Close Tab"
 msgstr "ჩანართის დახურვა"
 
@@ -2325,6 +2349,12 @@ msgstr ""
 
 msgid "Close window"
 msgstr "ფანჯრის დახურვა"
+
+msgid "Close {name}"
+msgstr ""
+
+msgid "Close {tab}"
+msgstr ""
 
 msgid "Closed arrow"
 msgstr "დახურული ისარი"
@@ -2358,6 +2388,9 @@ msgstr "ყველა გვერდის აკეცვა"
 
 msgid "Collapse all tools"
 msgstr "ყველა ხელსაწყოს აკეცვა"
+
+msgid "Collapse column to icons"
+msgstr ""
 
 msgid "Collapse tag"
 msgstr "ტეგის ჩაკეცვა"
@@ -2449,6 +2482,9 @@ msgstr "გამოჩნდება ეტაპში {m}. „მზად�
 msgid "Coming soon"
 msgstr ""
 
+msgid "Commands"
+msgstr ""
+
 msgid "Comment and form data"
 msgstr "კომენტარებისა და ფორმის მონაცემები"
 
@@ -2492,6 +2528,9 @@ msgid "Comments panel"
 msgstr "კომენტარების პანელი"
 
 msgid "Comments to send"
+msgstr ""
+
+msgid "Comments {n}"
 msgstr ""
 
 msgid "Comments, links and fields must be in the tag tree to be announced. Tag the annotations."
@@ -4321,6 +4360,9 @@ msgstr "ყველა გვერდის ჩამოშლა"
 msgid "Expand all tools"
 msgstr "ყველა ხელსაწყოს ჩამოშლა"
 
+msgid "Expand column"
+msgstr ""
+
 msgid "Expand tag"
 msgstr "ტეგის გაშლა"
 
@@ -4736,6 +4778,9 @@ msgstr ""
 
 msgid "Find options"
 msgstr "ძებნის პარამეტრები"
+
+msgid "Find Previous"
+msgstr ""
 
 msgid "Find text"
 msgstr "ტექსტის ძებნა"
@@ -5489,6 +5534,9 @@ msgstr ""
 msgid "Horizontal reversed"
 msgstr "ჰორიზონტალური, შებრუნებული"
 
+msgid "Horizontal ruler"
+msgstr ""
+
 msgid "Hotbar settings"
 msgstr "სწრაფი წვდომის ზოლის პარამეტრები"
 
@@ -6055,6 +6103,9 @@ msgstr "უფრო დიდი ტექსტი"
 msgid "Larger than 512 MiB"
 msgstr ""
 
+msgid "Larger Thumbnails"
+msgstr ""
+
 msgid "Larger thumbnails"
 msgstr "უფრო დიდი ესკიზები"
 
@@ -6370,6 +6421,9 @@ msgstr ""
 msgid "Lowering this forgets the oldest files. At 0 there is no list."
 msgstr "მნიშვნელობის შემცირებისას ყველაზე ძველი ფაილები სიიდან ამოიშლება. 0-ზე სია აღარ იქნება."
 
+msgid "Main menu"
+msgstr ""
+
 msgid "Make accessible"
 msgstr "ხელმისაწვდომად გადაკეთება"
 
@@ -6667,6 +6721,9 @@ msgstr "მეტი პარამეტრი"
 msgid "More options:"
 msgstr "მეტი პარამეტრი:"
 
+msgid "More tabs"
+msgstr ""
+
 msgid "more than one H heading in it"
 msgstr ""
 
@@ -6741,6 +6798,15 @@ msgstr "გვერდის გადატანა"
 
 msgid "Move pages"
 msgstr "გვერდების გადატანა"
+
+msgid "Move panel column"
+msgstr ""
+
+msgid "Move panel window"
+msgstr ""
+
+msgid "Move tab group"
+msgstr ""
 
 msgid "Move Tab Left"
 msgstr ""
@@ -7980,6 +8046,9 @@ msgstr "გვერდის ზომა და დამუშავება
 msgid "Page templates"
 msgstr "გვერდის შაბლონები"
 
+msgid "Page text"
+msgstr ""
+
 msgid "Page thumbnails"
 msgstr "გვერდების ესკიზები"
 
@@ -8029,6 +8098,9 @@ msgid "Page {pages} paints its own white backdrop, which would hide the backgrou
 msgstr "გვერდი {pages} საკუთარ თეთრ შევსებას ხატავს, რომელიც ფონს დამალავს. მისი ჩანაცვლება"
 
 msgid "Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied."
+msgstr ""
+
+msgid "Page {page} of {count}"
 msgstr ""
 
 msgid "Page {page}: {reading} {label}"
@@ -8160,8 +8232,14 @@ msgstr "გვერდები: {k} / {n}"
 msgid "Pan & zoom"
 msgstr ""
 
+msgid "Pane options"
+msgstr ""
+
 msgid "Panel layout could not be restored: {error}"
 msgstr "პანელების განლაგების აღდგენა ვერ მოხერხდა: {error}"
+
+msgid "Panel Menu"
+msgstr ""
 
 msgid "Panel move was not applied: {error}"
 msgstr "პანელის გადატანა არ გამოყენებულა: {error}"
@@ -8231,6 +8309,9 @@ msgstr ""
 
 msgid "Paste pages"
 msgstr "გვერდების ჩასმა"
+
+msgid "Pasteboard"
+msgstr ""
 
 msgid "Pattern strokes"
 msgstr ""
@@ -8369,6 +8450,9 @@ msgstr ""
 
 msgid "Pick a tool in the quick bar, or type above."
 msgstr "აირჩიეთ ხელსაწყო სწრაფ ზოლზე ან აკრიფეთ ზემოთ."
+
+msgid "Pick an annotation tool, or type above."
+msgstr ""
 
 msgid "Pick page position"
 msgstr ""
@@ -8569,6 +8653,9 @@ msgid "Press the new keys (Esc cancels)"
 msgstr ""
 
 msgid "Prevent G-SYNC/FreeSync flicker (applies at next launch)"
+msgstr ""
+
+msgid "Preview failed"
 msgstr ""
 
 msgid "Preview is for the bed. Set a region in inches below, or leave it empty for the whole sheet."
@@ -9325,6 +9412,9 @@ msgstr "რენდერი: hayro (საწყისი) · ინტერ�
 msgid "Rendering…"
 msgstr "რენდერდება…"
 
+msgid "Reopen"
+msgstr ""
+
 msgid "Reopen Closed Tab"
 msgstr "დახურული ჩანართის ხელახლა გახსნა"
 
@@ -9482,6 +9572,12 @@ msgstr ""
 
 msgid "Resize window to initial page"
 msgstr "ფანჯრის ზომის საწყის გვერდზე მორგება"
+
+msgid "Resolve"
+msgstr ""
+
+msgid "Restore Defaults"
+msgstr ""
 
 msgid "Restore defaults"
 msgstr ""
@@ -10123,6 +10219,9 @@ msgstr "სკრიპტები სენდბოქსში, ფაილ
 msgid "Scripts run in a sandbox without file or network access. With JavaScript off, Acrobat's standard format, validate and calculate functions still work."
 msgstr "სკრიპტები სენდბოქსში, ფაილებსა და ქსელზე წვდომის გარეშე სრულდება. JavaScript-ის გამორთვის შემთხვევაშიც Acrobat-ის სტანდარტული ფორმატირების, შემოწმებისა და გამოთვლის ფუნქციები მუშაობს."
 
+msgid "Scroll bars"
+msgstr ""
+
 msgid "Scroll long text"
 msgstr "გრძელი ტექსტის გადახვევა"
 
@@ -10149,6 +10248,12 @@ msgstr ""
 
 msgid "Search all tools…"
 msgstr "ყველა ხელსაწყოს ძიება…"
+
+msgid "Search commands"
+msgstr ""
+
+msgid "Search commands, tools and panels…"
+msgstr ""
 
 msgid "Search comments"
 msgstr "კომენტარების ძიება"
@@ -10179,6 +10284,9 @@ msgstr "ხელსაწყოებისა და ბრძანებე�
 
 msgid "Search tools…"
 msgstr "ხელსაწყოების ძიება…"
+
+msgid "Search:"
+msgstr ""
 
 msgid "Searchable Image"
 msgstr "საძიებო გამოსახულება"
@@ -10227,6 +10335,9 @@ msgstr "დაცვა შენახვისას მოიხსნებ�
 
 msgid "Select (V)"
 msgstr "მონიშვნა (V)"
+
+msgid "Select a command to see and change its shortcuts"
+msgstr ""
 
 msgid "Select a file first"
 msgstr "ჯერ აირჩიეთ ფაილი"
@@ -10314,6 +10425,9 @@ msgstr "აირჩიეთ ხელსაწყოები, რომლე
 
 msgid "Select Trigger:"
 msgstr "აირჩიეთ ტრიგერი:"
+
+msgid "Select {name}"
+msgstr ""
 
 msgid "Selected area"
 msgstr ""
@@ -10642,7 +10756,13 @@ msgstr ""
 msgid "Show in folder"
 msgstr ""
 
+msgid "Show in one column"
+msgstr ""
+
 msgid "Show in the tab strip"
+msgstr ""
+
+msgid "Show in two columns"
 msgstr ""
 
 msgid "Show layer"
@@ -10674,6 +10794,9 @@ msgstr "გვერდის კიდეების ჩრდილები�
 
 msgid "Show password"
 msgstr "პაროლის ჩვენება"
+
+msgid "Show replace"
+msgstr ""
 
 msgid "Show Report"
 msgstr "ანგარიშის ჩვენება"
@@ -10731,6 +10854,9 @@ msgstr "გვერდის შიგთავსის შემცირე�
 
 msgid "Side by side"
 msgstr "გვერდიგვერდ"
+
+msgid "Side panel"
+msgstr ""
 
 msgid "Side panels"
 msgstr "გვერდითი პანელები"
@@ -10955,6 +11081,9 @@ msgstr "უფრო პატარა გვერდები"
 msgid "Smaller text"
 msgstr ""
 
+msgid "Smaller Thumbnails"
+msgstr ""
+
 msgid "Smaller thumbnails"
 msgstr "უფრო პატარა ესკიზები"
 
@@ -11027,6 +11156,9 @@ msgstr "ზოგ გვერდზე დასათვლელი ტექ
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr ""
 
+msgid "Sort by: {sort}"
+msgstr ""
+
 msgid "Sort comments by:"
 msgstr "კომენტარების სორტირება:"
 
@@ -11048,6 +11180,9 @@ msgstr "ჰარი"
 
 msgid "Space Audit"
 msgstr "სივრცის ანალიზი"
+
+msgid "Space usage is unavailable for this file."
+msgstr ""
 
 msgid "Spacing between copies"
 msgstr ""
@@ -11317,6 +11452,9 @@ msgstr "შეჯამების პარამეტრები"
 msgid "Summarize with AI"
 msgstr ""
 
+msgid "Summarize…"
+msgstr ""
+
 msgid "Summary: {errors} errors, {warnings} warnings, {info} information"
 msgstr ""
 
@@ -11339,6 +11477,12 @@ msgid "Switch the scanner off and on again, wait until it is ready, then choose 
 msgstr ""
 
 msgid "Switch the scanner off and on again, wait until it is ready, then choose Try again."
+msgstr ""
+
+msgid "Switch theme"
+msgstr ""
+
+msgid "Switch to document"
 msgstr ""
 
 msgid "Switch to List view to change the pages it takes"
@@ -13166,6 +13310,9 @@ msgstr "დღეს"
 msgid "Today: {date}"
 msgstr "დღეს: {date}"
 
+msgid "Toggle fit"
+msgstr ""
+
 msgid "Toggle fit page / fit width"
 msgstr "გვერდში / სიგანეში ჩატევის გადართვა"
 
@@ -13194,6 +13341,9 @@ msgid "Too many windows for this document"
 msgstr ""
 
 msgid "Took too long to read"
+msgstr ""
+
+msgid "Tool group"
 msgstr ""
 
 msgid "Toolbar"
@@ -13761,6 +13911,9 @@ msgstr ""
 msgid "Vertical reversed"
 msgstr "ვერტიკალური, შებრუნებული"
 
+msgid "Vertical ruler"
+msgstr ""
+
 msgid "Vertical text cannot be moved with this selection."
 msgstr "ვერტიკალური ტექსტის ამ მონიშვნით გადატანა შეუძლებელია."
 
@@ -13787,6 +13940,9 @@ msgstr "რევიზია {n}-ის ნახვა"
 
 msgid "View signed version"
 msgstr "ხელმოწერილი ვერსიის ნახვა"
+
+msgid "View {n}"
+msgstr ""
 
 msgid "View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it."
 msgstr ""
@@ -14520,6 +14676,9 @@ msgid "{s} action"
 msgstr "ქმედება ({s})"
 
 msgid "{s} actions run in the JavaScript engine (M6)"
+msgstr ""
+
+msgid "{tab}, modified"
 msgstr ""
 
 msgid "{type} has {count} elements, but they come in sets of {n}"
